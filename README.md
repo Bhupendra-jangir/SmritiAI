@@ -97,7 +97,7 @@ SmritiAI is a Firefox browser extension that uses AI-powered semantic search to 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/PranavInani/SmritiAI.git
+   git clone https://github.com/Bhupendra-jangir/SmritiAI.git
    cd SmritiAI
    ```
 
