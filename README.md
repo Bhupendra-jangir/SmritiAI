@@ -1,5 +1,4 @@
 # SmritiAI 🧠
-[🦊Get on Firefox store](https://addons.mozilla.org/en-US/firefox/addon/smritiai/)
 
 **Search Your Browser History with AI**
 
